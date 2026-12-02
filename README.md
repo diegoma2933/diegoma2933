@@ -16,7 +16,7 @@
 
 <p align="center">
   <a href="mailto:diegoma2933@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>&nbsp;&nbsp;
-  <a href="https://www.diegomartinarellano.com"><img src="https://img.shields.io/badge/Porfolio-1f4fa3?style=for-the-badge&logo=astro&logoColor=white" alt="Porfolio"></a>&nbsp;&nbsp;
+  <a href="https://www.diegomartinarellano.com"><img src="https://img.shields.io/badge/Porfolio-1f4fa3?style=for-the-badge" alt="Porfolio"></a>&nbsp;&nbsp;
   <a href="https://www.linkedin.com/in/diego-martin-arellano/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
 </p>
 
@@ -54,7 +54,7 @@ Aplicaciones propias que he desarrollado.
 | Proyecto | Qué es | Estado |
 |---|---|:---:|
 | **Barbelite** | Las citas de tu barbería, reservadas en segundos. | 🟡 Próximamente |
-| **MyFinance** | Tus finanzas claras: lo que entra, lo que gastas y lo que ahorras. | 🟡 Próximamente |
+| **[MyFinance](https://myfinance-app.dimawebapp.com/)** | Tus finanzas claras: lo que entra, lo que gastas y lo que ahorras. | 🟢 Publicado |
 | **[Apañao'](https://apanao-app.dimawebapp.com/)** | Menú, compra y tareas de casa, organizados en una sola app. | 🟢 Publicado |
 | **[Planexa](https://planexa.dimawebapp.com/)** | Los proyectos de tu equipo en marcha, con una oficina virtual para trabajar juntos. | 🟢 Publicado |
 | **[Trackora](https://trackora.dimawebapp.com/)** | El portal donde tus clientes siguen sus proyectos en tiempo real. | 🟢 Publicado |
