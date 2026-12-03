@@ -16,7 +16,7 @@
 
 <p align="center">
   <a href="mailto:diegoma2933@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge" alt="Email"></a>&nbsp;&nbsp;
-  <a href="https://www.diegomartinarellano.com/en"><img src="https://img.shields.io/badge/Portfolio-1f4fa3?style=for-the-badge&logo=astro&logoColor=white" alt="Portfolio"></a>&nbsp;&nbsp;
+  <a href="https://www.diegomartinarellano.com/en"><img src="https://img.shields.io/badge/Portfolio-1f4fa3?style=for-the-badge" alt="Portfolio"></a>&nbsp;&nbsp;
   <a href="https://www.linkedin.com/in/diego-martin-arellano/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
 </p>
 
@@ -54,7 +54,7 @@ My own applications.
 | Project | What it is | Status |
 |---|---|:---:|
 | **Barbelite** | Your barbershop bookings, made in seconds. | 🟡 Coming soon |
-| **MyFinance** | Your finances made clear: what comes in, what you spend and what you save. | 🟡 Coming soon |
+| **[MyFinance](https://myfinance-app.dimawebapp.com/)** | Your finances made clear: what comes in, what you spend and what you save. | 🟢 Live |
 | **[Apañao'](https://apanao-app.dimawebapp.com/)** | Home menus, shopping and chores, organised in one app. | 🟢 Live |
 | **[Planexa](https://planexa.dimawebapp.com/)** | Your team’s projects on track, with a virtual office to work together. | 🟢 Live |
 | **[Trackora](https://trackora.dimawebapp.com/)** | The portal where your clients follow their projects in real time. | 🟢 Live |
