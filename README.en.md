@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://www.diegomartinarellano.com/en">
+  <a href="https://diegomartinarellano.com/en">
     <img src="./profile/banner.png" alt="Diego Martín Arellano · Full-Stack Developer · I know the whole application, from code to system." width="100%">
   </a>
 </p>
@@ -16,7 +16,7 @@
 
 <p align="center">
   <a href="mailto:diegoma2933@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge" alt="Email"></a>&nbsp;&nbsp;
-  <a href="https://www.diegomartinarellano.com/en"><img src="https://img.shields.io/badge/Portfolio-1f4fa3?style=for-the-badge" alt="Portfolio"></a>&nbsp;&nbsp;
+  <a href="https://diegomartinarellano.com/en"><img src="https://img.shields.io/badge/Portfolio-1f4fa3?style=for-the-badge" alt="Portfolio"></a>&nbsp;&nbsp;
   <a href="https://www.linkedin.com/in/diego-martin-arellano/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
 </p>
 
@@ -60,9 +60,9 @@ My own applications.
 | **[Trackora](https://trackora.dimawebapp.com/)** | The portal where your clients follow their projects in real time. | 🟢 Live |
 | **FundSelector** | Pick investment funds on data, not gut feeling, with the report ready in Excel. | 🔒 Private |
 | **[Gestempo](https://gestempo.dimawebapp.com/)** | Your company’s HR and invoicing in one place, with AI invoice reading. | 🟢 Live |
-| **[Asesoría Javier](https://www.asesoriajavier.es/)** | The website that conveys the trust of an employment, tax and legal advisory firm. | 🟢 Live |
-| **[DimaWebApp](https://www.dimawebapp.com)** | My custom software company: websites, applications and automation. | 🟢 Live |
-| **[Portfolio](https://www.diegomartinarellano.com/en)** | Website about my professional career. | 🟢 Live |
+| **[Asesoría Javier](https://asesoriajavier.es/)** | The website that conveys the trust of an employment, tax and legal advisory firm. | 🟢 Live |
+| **[DimaWebApp](https://dimawebapp.com)** | My custom software company: websites, applications and automation. | 🟢 Live |
+| **[Portfolio](https://diegomartinarellano.com/en)** | Website about my professional career. | 🟢 Live |
 
 <br>
 
@@ -76,5 +76,5 @@ My own applications.
 <br>
 
 <p align="center">
-  <strong>Shall we talk?</strong> Write to me at <a href="mailto:diegoma2933@gmail.com">diegoma2933@gmail.com</a> or visit <a href="https://www.diegomartinarellano.com/en">diegomartinarellano.com</a> 🚀
+  <strong>Shall we talk?</strong> Write to me at <a href="mailto:diegoma2933@gmail.com">diegoma2933@gmail.com</a> or visit <a href="https://diegomartinarellano.com/en">diegomartinarellano.com</a> 🚀
 </p>
