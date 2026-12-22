@@ -55,7 +55,7 @@ Aplicaciones propias que he desarrollado.
 |---|---|:---:|
 | **Barbelite** | Las citas de tu barbería, reservadas en segundos. | 🟡 Próximamente |
 | **[MyFinance](https://myfinance-app.dimawebapp.com/)** | Tus finanzas claras: lo que entra, lo que gastas y lo que ahorras. | 🟢 Publicado |
-| **[Apañao'](https://apanao-app.dimawebapp.com/)** | Menú, compra y tareas de casa, organizados en una sola app. | 🟢 Publicado |
+| **[Apañao'](https://apanao.dimawebapp.com/)** | Menú, compra y tareas de casa, organizados en una sola app. | 🟢 Publicado |
 | **[Planexa](https://planexa.dimawebapp.com/)** | Los proyectos de tu equipo en marcha, con una oficina virtual para trabajar juntos. | 🟢 Publicado |
 | **[Trackora](https://trackora.dimawebapp.com/)** | El portal donde tus clientes siguen sus proyectos en tiempo real. | 🟢 Publicado |
 | **FundSelector** | Elige fondos de inversión con datos, no a ojo, y con el informe listo en Excel. | 🔒 Privado |

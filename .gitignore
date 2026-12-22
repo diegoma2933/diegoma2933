@@ -1,0 +1,10 @@
+
+# Claves, certificados y entornos locales: nunca al repositorio
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+.env.local
+.env.*.local
+.env.production
