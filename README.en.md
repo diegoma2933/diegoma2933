@@ -53,15 +53,18 @@ My own applications.
 
 | Project | What it is | Status |
 |---|---|:---:|
-| **Barbelite** | Your barbershop bookings, made in seconds. | 🟡 Coming soon |
+| **[Barbelite](https://barbelite.com)** | Your barbershop bookings, made in seconds. | 🟢 Live |
+| **[Planexa](https://planexa.dimawebapp.com/)** | Your team’s projects on track, with a virtual office to work together. | 🟢 Live |
 | **[MyFinance](https://myfinance-app.dimawebapp.com/)** | Your finances made clear: what comes in, what you spend and what you save. | 🟢 Live |
 | **[Apañao'](https://apanao.dimawebapp.com/)** | Home menus, shopping and chores, organised in one app. | 🟢 Live |
-| **[Planexa](https://planexa.dimawebapp.com/)** | Your team’s projects on track, with a virtual office to work together. | 🟢 Live |
-| **[Trackora](https://trackora.dimawebapp.com/)** | The portal where your clients follow their projects in real time. | 🟢 Live |
 | **FundSelector** | Pick investment funds on data, not gut feeling, with the report ready in Excel. | 🔒 Private |
-| **[Gestempo](https://gestempo.dimawebapp.com/)** | Your company’s HR and invoicing in one place, with AI invoice reading. | 🟢 Live |
-| **[Asesoría Javier](https://asesoriajavier.es/)** | The website that conveys the trust of an employment, tax and legal advisory firm. | 🟢 Live |
 | **[DimaWebApp](https://dimawebapp.com)** | My custom software company: websites, applications and automation. | 🟢 Live |
+| **Seguimiento DimaWebApp** | The private area where my clients follow their projects and report issues. | 🔒 Private |
+| **Gestión DimaWebApp** | My company’s internal tool: human resources and invoicing. | 🔒 Private |
+| **[KeepMove](https://www.keepmove.net/)** | Futsal training for coaches. | 🟢 Live |
+| **[Asesoría Javier](https://asesoriajavier.es/)** | The website that conveys the trust of an employment, tax and legal advisory firm. | 🟢 Live |
+| **Gestión Asesoría Javier** | Leave, hours and employment documents for the advisory firm’s team. | 🔒 Private |
+| **Autofacturación Asesoría Javier** | Reads invoices with AI and leaves them ready to export to Excel. | 🔒 Private |
 | **[Portfolio](https://diegomartinarellano.com/en)** | Website about my professional career. | 🟢 Live |
 
 <br>
