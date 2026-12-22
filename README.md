@@ -53,15 +53,18 @@ Aplicaciones propias que he desarrollado.
 
 | Proyecto | Qué es | Estado |
 |---|---|:---:|
-| **Barbelite** | Las citas de tu barbería, reservadas en segundos. | 🟡 Próximamente |
+| **[Barbelite](https://barbelite.com)** | Las citas de tu barbería, reservadas en segundos. | 🟢 Publicado |
+| **[Planexa](https://planexa.dimawebapp.com/)** | Los proyectos de tu equipo en marcha, con una oficina virtual para trabajar juntos. | 🟢 Publicado |
 | **[MyFinance](https://myfinance-app.dimawebapp.com/)** | Tus finanzas claras: lo que entra, lo que gastas y lo que ahorras. | 🟢 Publicado |
 | **[Apañao'](https://apanao.dimawebapp.com/)** | Menú, compra y tareas de casa, organizados en una sola app. | 🟢 Publicado |
-| **[Planexa](https://planexa.dimawebapp.com/)** | Los proyectos de tu equipo en marcha, con una oficina virtual para trabajar juntos. | 🟢 Publicado |
-| **[Trackora](https://trackora.dimawebapp.com/)** | El portal donde tus clientes siguen sus proyectos en tiempo real. | 🟢 Publicado |
 | **FundSelector** | Elige fondos de inversión con datos, no a ojo, y con el informe listo en Excel. | 🔒 Privado |
-| **[Gestempo](https://gestempo.dimawebapp.com/)** | RR. HH. y facturación de tu empresa en un solo sitio, con lectura de facturas por IA. | 🟢 Publicado |
-| **[Asesoría Javier](https://asesoriajavier.es/)** | La web que transmite la confianza de una asesoría laboral, fiscal y jurídica. | 🟢 Publicado |
 | **[DimaWebApp](https://dimawebapp.com)** | Mi empresa de software a medida: webs, aplicaciones y automatización. | 🟢 Publicado |
+| **Seguimiento DimaWebApp** | El área privada donde mis clientes siguen sus proyectos y abren incidencias. | 🔒 Privado |
+| **Gestión DimaWebApp** | La herramienta interna de mi empresa: recursos humanos y facturación. | 🔒 Privado |
+| **[KeepMove](https://www.keepmove.net/)** | Formación en fútbol sala para entrenadores. | 🟢 Publicado |
+| **[Asesoría Javier](https://asesoriajavier.es/)** | La web que transmite la confianza de una asesoría laboral, fiscal y jurídica. | 🟢 Publicado |
+| **Gestión Asesoría Javier** | Vacaciones, horas y documentación laboral del equipo de la asesoría. | 🔒 Privado |
+| **Autofacturación Asesoría Javier** | Lee las facturas con IA y las deja listas para exportar a Excel. | 🔒 Privado |
 | **[Porfolio](https://diegomartinarellano.com)** | Web sobre mi carrera profesional. | 🟢 Publicado |
 
 <br>
