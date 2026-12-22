@@ -55,7 +55,7 @@ My own applications.
 |---|---|:---:|
 | **Barbelite** | Your barbershop bookings, made in seconds. | 🟡 Coming soon |
 | **[MyFinance](https://myfinance-app.dimawebapp.com/)** | Your finances made clear: what comes in, what you spend and what you save. | 🟢 Live |
-| **[Apañao'](https://apanao-app.dimawebapp.com/)** | Home menus, shopping and chores, organised in one app. | 🟢 Live |
+| **[Apañao'](https://apanao.dimawebapp.com/)** | Home menus, shopping and chores, organised in one app. | 🟢 Live |
 | **[Planexa](https://planexa.dimawebapp.com/)** | Your team’s projects on track, with a virtual office to work together. | 🟢 Live |
 | **[Trackora](https://trackora.dimawebapp.com/)** | The portal where your clients follow their projects in real time. | 🟢 Live |
 | **FundSelector** | Pick investment funds on data, not gut feeling, with the report ready in Excel. | 🔒 Private |
