@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://diegomartinarellano.com/en">
-    <img src="./profile/banner-bn.png" alt="Diego Martín Arellano · Full-Stack Developer · I know the whole application, from code to system." width="100%">
+    <img src="./profile/banner-toledo.png" alt="Line drawing of Toledo: the cathedral, the Alcázar and the bridge over the Tagus." width="100%">
   </a>
 </p>
 
