@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://diegomartinarellano.com/en">
-    <img src="./profile/banner-toledo.png" alt="Line drawing of Toledo: the cathedral, the Alcázar and the bridge over the Tagus." width="100%">
+    <img src="./profile/banner-toledo.svg" alt="Line drawing of Toledo: the cathedral, the Alcázar and the bridge over the Tagus." width="100%">
   </a>
 </p>
 

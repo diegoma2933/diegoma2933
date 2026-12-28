@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://diegomartinarellano.com">
-    <img src="./profile/banner-toledo.png" alt="Dibujo de línea de Toledo: la catedral, el Alcázar y el puente sobre el Tajo." width="100%">
+    <img src="./profile/banner-toledo.svg" alt="Dibujo de línea de Toledo: la catedral, el Alcázar y el puente sobre el Tajo." width="100%">
   </a>
 </p>
 
