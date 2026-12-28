@@ -13,7 +13,7 @@
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
-            fill: #58a6ff;
+            fill: #ffffff;
             animation: fadeInAnimation 0.8s ease-in-out forwards;
           }
           @supports(-moz-appearance: auto) {
@@ -38,7 +38,7 @@
       }
     }
     .stat {
-      font: 600 14px 'Segoe UI', Ubuntu, "Helvetica Neue", Sans-Serif; fill: #c9d1d9;
+      font: 600 14px 'Segoe UI', Ubuntu, "Helvetica Neue", Sans-Serif; fill: #dcdce0;
     }
     @supports(-moz-appearance: auto) {
       /* Selector detects Firefox */
@@ -47,7 +47,7 @@
     .bold { font-weight: 700 }
     .lang-name {
       font: 400 11px "Segoe UI", Ubuntu, Sans-Serif;
-      fill: #c9d1d9;
+      fill: #dcdce0;
     }
     .stagger {
       opacity: 0;
@@ -99,9 +99,9 @@
           y="0.5"
           rx="4.5"
           height="99%"
-          stroke="#30363d"
+          stroke="#434349"
           width="454"
-          fill="#0d1117"
+          fill="#1c1c1f"
           stroke-opacity="1"
         />
 
@@ -140,7 +140,7 @@
           y="0"
           width="147.38"
           height="8"
-          fill="#3178c6"
+          fill="#ffffff"
         />
       
         <rect
@@ -150,7 +150,7 @@
           y="0"
           width="112.39"
           height="8"
-          fill="#ff5a03"
+          fill="#8f8f97"
         />
       
         <rect
@@ -160,7 +160,7 @@
           y="0"
           width="94.17"
           height="8"
-          fill="#f1e05a"
+          fill="#c9c9d0"
         />
       
         <rect
@@ -170,7 +170,7 @@
           y="0"
           width="28.92"
           height="8"
-          fill="#663399"
+          fill="#6c6c73"
         />
       
         <rect
@@ -180,7 +180,7 @@
           y="0"
           width="14.81"
           height="8"
-          fill="#7355dd"
+          fill="#a3a3ab"
         />
       
         <rect
@@ -190,49 +190,49 @@
           y="0"
           width="17.32"
           height="8"
-          fill="#e34c26"
+          fill="#55555b"
         />
       
       
     <g transform="translate(0, 25)">
       <g transform="translate(0, 0)"><g transform="translate(0, 0)">
     <g class="stagger" style="animation-delay: 450ms">
-      <circle cx="5" cy="6" r="5" fill="#3178c6" />
+      <circle cx="5" cy="6" r="5" fill="#ffffff" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
         TypeScript 36.39%
       </text>
     </g>
   </g><g transform="translate(0, 25)">
     <g class="stagger" style="animation-delay: 600ms">
-      <circle cx="5" cy="6" r="5" fill="#ff5a03" />
+      <circle cx="5" cy="6" r="5" fill="#8f8f97" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
         Astro 27.75%
       </text>
     </g>
   </g><g transform="translate(0, 50)">
     <g class="stagger" style="animation-delay: 750ms">
-      <circle cx="5" cy="6" r="5" fill="#f1e05a" />
+      <circle cx="5" cy="6" r="5" fill="#c9c9d0" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
         JavaScript 23.25%
       </text>
     </g>
   </g></g><g transform="translate(150, 0)"><g transform="translate(0, 0)">
     <g class="stagger" style="animation-delay: 450ms">
-      <circle cx="5" cy="6" r="5" fill="#663399" />
+      <circle cx="5" cy="6" r="5" fill="#6c6c73" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
         CSS 7.14%
       </text>
     </g>
   </g><g transform="translate(0, 25)">
     <g class="stagger" style="animation-delay: 600ms">
-      <circle cx="5" cy="6" r="5" fill="#7355dd" />
+      <circle cx="5" cy="6" r="5" fill="#a3a3ab" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
         C# 3.66%
       </text>
     </g>
   </g><g transform="translate(0, 50)">
     <g class="stagger" style="animation-delay: 750ms">
-      <circle cx="5" cy="6" r="5" fill="#e34c26" />
+      <circle cx="5" cy="6" r="5" fill="#55555b" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
         HTML 1.81%
       </text>
