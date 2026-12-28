@@ -58,13 +58,13 @@ My own applications.
 | **[MyFinance](https://myfinance-app.dimawebapp.com/)** | Your finances made clear: what comes in, what you spend and what you save. | 🟢 Live |
 | **[Apañao'](https://apanao.dimawebapp.com/)** | Home menus, shopping and chores, organised in one app. | 🟢 Live |
 | **FundSelector** | Pick investment funds on data, not gut feeling, with the report ready in Excel. | 🔒 Private |
-| **[DimaWebApp](https://dimawebapp.com)** | My custom software company: websites, applications and automation. | 🟢 Live |
-| **Seguimiento DimaWebApp** | The private area where my clients follow their projects and report issues. | 🔒 Private |
 | **Gestión DimaWebApp** | My company’s internal tool: human resources and invoicing. | 🔒 Private |
+| **Seguimiento DimaWebApp** | The private area where my clients follow their projects and report issues. | 🔒 Private |
+| **[DimaWebApp](https://dimawebapp.com)** | My custom software company: websites, applications and automation. | 🟢 Live |
 | **[KeepMove](https://www.keepmove.net/)** | Futsal training for coaches. | 🟢 Live |
-| **[Asesoría Javier](https://asesoriajavier.es/)** | The website that conveys the trust of an employment, tax and legal advisory firm. | 🟢 Live |
 | **Gestión Asesoría Javier** | Leave, hours and employment documents for the advisory firm’s team. | 🔒 Private |
 | **Autofacturación Asesoría Javier** | Reads invoices with AI and leaves them ready to export to Excel. | 🔒 Private |
+| **[Asesoría Javier](https://asesoriajavier.es/)** | The website that conveys the trust of an employment, tax and legal advisory firm. | 🟢 Live |
 | **[Portfolio](https://diegomartinarellano.com/en)** | Website about my professional career. | 🟢 Live |
 
 <br>

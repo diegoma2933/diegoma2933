@@ -58,13 +58,13 @@ Aplicaciones propias que he desarrollado.
 | **[MyFinance](https://myfinance-app.dimawebapp.com/)** | Tus finanzas claras: lo que entra, lo que gastas y lo que ahorras. | 🟢 Publicado |
 | **[Apañao'](https://apanao.dimawebapp.com/)** | Menú, compra y tareas de casa, organizados en una sola app. | 🟢 Publicado |
 | **FundSelector** | Elige fondos de inversión con datos, no a ojo, y con el informe listo en Excel. | 🔒 Privado |
-| **[DimaWebApp](https://dimawebapp.com)** | Mi empresa de software a medida: webs, aplicaciones y automatización. | 🟢 Publicado |
-| **Seguimiento DimaWebApp** | El área privada donde mis clientes siguen sus proyectos y abren incidencias. | 🔒 Privado |
 | **Gestión DimaWebApp** | La herramienta interna de mi empresa: recursos humanos y facturación. | 🔒 Privado |
+| **Seguimiento DimaWebApp** | El área privada donde mis clientes siguen sus proyectos y abren incidencias. | 🔒 Privado |
+| **[DimaWebApp](https://dimawebapp.com)** | Mi empresa de software a medida: webs, aplicaciones y automatización. | 🟢 Publicado |
 | **[KeepMove](https://www.keepmove.net/)** | Formación en fútbol sala para entrenadores. | 🟢 Publicado |
-| **[Asesoría Javier](https://asesoriajavier.es/)** | La web que transmite la confianza de una asesoría laboral, fiscal y jurídica. | 🟢 Publicado |
 | **Gestión Asesoría Javier** | Vacaciones, horas y documentación laboral del equipo de la asesoría. | 🔒 Privado |
 | **Autofacturación Asesoría Javier** | Lee las facturas con IA y las deja listas para exportar a Excel. | 🔒 Privado |
+| **[Asesoría Javier](https://asesoriajavier.es/)** | La web que transmite la confianza de una asesoría laboral, fiscal y jurídica. | 🟢 Publicado |
 | **[Porfolio](https://diegomartinarellano.com)** | Web sobre mi carrera profesional. | 🟢 Publicado |
 
 <br>
