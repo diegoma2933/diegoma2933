@@ -84,4 +84,4 @@ Aplicaciones propias que he desarrollado.
 
 <h3><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/es/title-talk-dark.svg"><img src="./profile/es/title-talk-light.svg" alt="¿Hablamos?"></picture></h3>
 
-Escríbeme a <a href="mailto:diegoma2933@gmail.com">diegoma2933@gmail.com</a> o visita <a href="https://diegomartinarellano.com">diegomartinarellano.com</a> 🚀
+Escríbeme a <a href="mailto:diegoma2933@gmail.com">diegoma2933@gmail.com</a> o visita <a href="https://diegomartinarellano.com">diegomartinarellano.com</a>
