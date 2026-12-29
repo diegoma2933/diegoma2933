@@ -84,4 +84,4 @@ My own applications.
 
 <h3><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/en/title-talk-dark.svg"><img src="./profile/en/title-talk-light.svg" alt="Shall we talk?"></picture></h3>
 
-Write to me at <a href="mailto:diegoma2933@gmail.com">diegoma2933@gmail.com</a> or visit <a href="https://diegomartinarellano.com/en">diegomartinarellano.com</a> 🚀
+Write to me at <a href="mailto:diegoma2933@gmail.com">diegoma2933@gmail.com</a> or visit <a href="https://diegomartinarellano.com/en">diegomartinarellano.com</a>
