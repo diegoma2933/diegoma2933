@@ -1,8 +1,8 @@
 
       <svg
-        width="455"
+        width="300"
         height="165"
-        viewBox="0 0 455 165"
+        viewBox="0 0 300 165"
         fill="none"
         xmlns="http://www.w3.org/2000/svg"
         role="img"
@@ -100,7 +100,7 @@
           rx="4.5"
           height="99%"
           stroke="#434349"
-          width="454"
+          width="299"
           fill="#1c1c1f"
           stroke-opacity="1"
         />
@@ -130,7 +130,7 @@
       
   
       <mask id="rect-mask">
-          <rect x="0" y="0" width="405" height="8" fill="white" rx="5"/>
+          <rect x="0" y="0" width="250" height="8" fill="white" rx="5"/>
         </mask>
         
         <rect
@@ -138,7 +138,7 @@
           data-testid="lang-progress"
           x="0"
           y="0"
-          width="147.38"
+          width="88.05"
           height="8"
           fill="#ffffff"
         />
@@ -146,9 +146,9 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="147.38"
+          x="88.05"
           y="0"
-          width="112.39"
+          width="71.8"
           height="8"
           fill="#8f8f97"
         />
@@ -156,9 +156,9 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="259.77"
+          x="159.85"
           y="0"
-          width="94.17"
+          width="58.34"
           height="8"
           fill="#c9c9d0"
         />
@@ -166,9 +166,9 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="353.94"
+          x="218.19"
           y="0"
-          width="28.92"
+          width="17.66"
           height="8"
           fill="#6c6c73"
         />
@@ -176,9 +176,9 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="382.86"
+          x="235.85"
           y="0"
-          width="14.81"
+          width="19.78"
           height="8"
           fill="#a3a3ab"
         />
@@ -186,9 +186,9 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="397.67"
+          x="245.63"
           y="0"
-          width="17.32"
+          width="14.379999999999999"
           height="8"
           fill="#55555b"
         />
@@ -199,42 +199,42 @@
     <g class="stagger" style="animation-delay: 450ms">
       <circle cx="5" cy="6" r="5" fill="#ffffff" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        TypeScript 36.39%
+        TypeScript 35.22%
       </text>
     </g>
   </g><g transform="translate(0, 25)">
     <g class="stagger" style="animation-delay: 600ms">
       <circle cx="5" cy="6" r="5" fill="#8f8f97" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        Astro 27.75%
+        Astro 28.72%
       </text>
     </g>
   </g><g transform="translate(0, 50)">
     <g class="stagger" style="animation-delay: 750ms">
       <circle cx="5" cy="6" r="5" fill="#c9c9d0" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        JavaScript 23.25%
+        JavaScript 23.34%
       </text>
     </g>
   </g></g><g transform="translate(150, 0)"><g transform="translate(0, 0)">
     <g class="stagger" style="animation-delay: 450ms">
       <circle cx="5" cy="6" r="5" fill="#6c6c73" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        CSS 7.14%
+        CSS 7.06%
       </text>
     </g>
   </g><g transform="translate(0, 25)">
     <g class="stagger" style="animation-delay: 600ms">
       <circle cx="5" cy="6" r="5" fill="#a3a3ab" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        C# 3.66%
+        C# 3.91%
       </text>
     </g>
   </g><g transform="translate(0, 50)">
     <g class="stagger" style="animation-delay: 750ms">
       <circle cx="5" cy="6" r="5" fill="#55555b" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        HTML 1.81%
+        HTML 1.75%
       </text>
     </g>
   </g></g>
