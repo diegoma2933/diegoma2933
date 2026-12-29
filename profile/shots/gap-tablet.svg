@@ -1,6 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="16" height="222" viewBox="0 0 16 222"><style>svg{--ink:#1c1c1f;--on:#fff;--text-2:#5b5b62;--card:#f2f2f4;--paper:#fff;--border:#85858d;--chip:#dcdce1;--rule:#c6c6cc}@media(prefers-color-scheme:dark){svg{--ink:#f2f2f4;--on:#1c1c1f;--text-2:#b4b4ba;--card:#1c1c1f;--paper:#1c1c1f;--border:#6c6c73;--chip:#38383d;--rule:#4a4a50}}.ink{fill:var(--ink)}.on{fill:var(--on)}.t2{fill:var(--text-2)}.card{fill:var(--card)}.paper{fill:var(--paper)}
 .ink .line{stroke:var(--ink)}.on .line{stroke:var(--on)}.t2 .line{stroke:var(--text-2)}.edge{fill:var(--paper);stroke:var(--border)}
 .chip{fill:var(--chip)}.rule{fill:none;stroke:var(--rule)}
-.beat{animation:beat 2s ease-in-out infinite}@keyframes beat{50%{opacity:.25}}
 .draw .line *{stroke-dasharray:1 1.1;animation:draw 9s ease-in-out infinite}@keyframes draw{0%,100%{stroke-dashoffset:1.05}16%,92%{stroke-dashoffset:0}}
 .shine{animation:shine 7s ease-in-out infinite}@keyframes shine{0%,60%{transform:translateX(-140px)}100%{transform:translateX(var(--to))}}@media(prefers-reduced-motion:reduce){*{animation:none!important}.draw .line *{stroke-dasharray:none}.shine{display:none}}</style></svg>
