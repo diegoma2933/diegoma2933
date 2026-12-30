@@ -138,7 +138,7 @@
           data-testid="lang-progress"
           x="0"
           y="0"
-          width="88.05"
+          width="87.57"
           height="8"
           fill="#ffffff"
         />
@@ -146,9 +146,9 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="88.05"
+          x="87.57"
           y="0"
-          width="71.8"
+          width="72.45"
           height="8"
           fill="#8f8f97"
         />
@@ -156,7 +156,7 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="159.85"
+          x="160.01999999999998"
           y="0"
           width="58.34"
           height="8"
@@ -166,9 +166,9 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="218.19"
+          x="218.35999999999999"
           y="0"
-          width="17.66"
+          width="17.56"
           height="8"
           fill="#6c6c73"
         />
@@ -176,9 +176,9 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="235.85"
+          x="235.92"
           y="0"
-          width="19.78"
+          width="19.72"
           height="8"
           fill="#a3a3ab"
         />
@@ -186,9 +186,9 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="245.63"
+          x="245.64"
           y="0"
-          width="14.379999999999999"
+          width="14.35"
           height="8"
           fill="#55555b"
         />
@@ -199,14 +199,14 @@
     <g class="stagger" style="animation-delay: 450ms">
       <circle cx="5" cy="6" r="5" fill="#ffffff" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        TypeScript 35.22%
+        TypeScript 35.03%
       </text>
     </g>
   </g><g transform="translate(0, 25)">
     <g class="stagger" style="animation-delay: 600ms">
       <circle cx="5" cy="6" r="5" fill="#8f8f97" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        Astro 28.72%
+        Astro 28.98%
       </text>
     </g>
   </g><g transform="translate(0, 50)">
@@ -220,21 +220,21 @@
     <g class="stagger" style="animation-delay: 450ms">
       <circle cx="5" cy="6" r="5" fill="#6c6c73" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        CSS 7.06%
+        CSS 7.02%
       </text>
     </g>
   </g><g transform="translate(0, 25)">
     <g class="stagger" style="animation-delay: 600ms">
       <circle cx="5" cy="6" r="5" fill="#a3a3ab" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        C# 3.91%
+        C# 3.89%
       </text>
     </g>
   </g><g transform="translate(0, 50)">
     <g class="stagger" style="animation-delay: 750ms">
       <circle cx="5" cy="6" r="5" fill="#55555b" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        HTML 1.75%
+        HTML 1.74%
       </text>
     </g>
   </g></g>
