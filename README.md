@@ -6,7 +6,7 @@
   <a href="https://diegomartinarellano.com"><img src="./profile/banner-toledo.svg" alt="Dibujo de línea de Toledo: la catedral, el Alcázar y el puente sobre el Tajo." width="100%"></a>
 </p>
 
-<h3>¡Hola! 👋 Soy</h3>
+<h3><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/es/hello-dark.svg"><img src="./profile/es/hello-light.svg" alt="Hola, soy"></picture></h3>
 
 <h3><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/name-dark.svg"><img src="./profile/name-light.svg" alt="Diego Martín Arellano"></picture></h3>
 
@@ -22,7 +22,7 @@
 
 <picture><img src="./profile/layers.svg" align="right" width="30%" alt=""></picture>
 
-<h3><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/es/title-about-dark.svg"><img src="./profile/es/title-about-light.svg" alt="👨‍💻 Sobre mí"></picture></h3>
+<h3><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/es/label-about-dark.svg"><img src="./profile/es/label-about-light.svg" align="top" alt="Sobre mí"></picture><br><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/es/title-about-1-dark.svg"><img src="./profile/es/title-about-1-light.svg" align="top" alt="Conozco"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="./profile/es/title-about-2-dark.svg"><img src="./profile/es/title-about-2-light.svg" align="top" alt="la"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="./profile/es/title-about-3-dark.svg"><img src="./profile/es/title-about-3-light.svg" align="top" alt="aplicación"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="./profile/es/title-about-4-dark.svg"><img src="./profile/es/title-about-4-light.svg" align="top" alt="entera,"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="./profile/es/title-about-5-dark.svg"><img src="./profile/es/title-about-5-light.svg" align="top" alt="desde"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="./profile/es/title-about-6-dark.svg"><img src="./profile/es/title-about-6-light.svg" align="top" alt="el"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="./profile/es/title-about-7-dark.svg"><img src="./profile/es/title-about-7-light.svg" align="top" alt="código"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="./profile/es/title-about-8-dark.svg"><img src="./profile/es/title-about-8-light.svg" align="top" alt="al"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="./profile/es/title-about-9-dark.svg"><img src="./profile/es/title-about-9-light.svg" align="top" alt="sistema."></picture></h3>
 
 Me apasiona la tecnología. Estoy especializado en el desarrollo full-stack y la administración de sistemas, con un enfoque principal en la programación y el mantenimiento de aplicaciones web.
 
@@ -32,7 +32,7 @@ Me motiva participar en proyectos de alto impacto. Además, sigo formándome de 
 
 <br clear="all">
 
-<h3><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/es/title-tech-dark.svg"><img src="./profile/es/title-tech-light.svg" alt="🛠️ Tecnologías"></picture></h3>
+<h3><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/es/label-tech-dark.svg"><img src="./profile/es/label-tech-light.svg" align="top" alt="Tecnologías"></picture><br><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/es/title-tech-1-dark.svg"><img src="./profile/es/title-tech-1-light.svg" align="top" alt="Con"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="./profile/es/title-tech-2-dark.svg"><img src="./profile/es/title-tech-2-light.svg" align="top" alt="qué"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="./profile/es/title-tech-3-dark.svg"><img src="./profile/es/title-tech-3-light.svg" align="top" alt="trabajo"></picture></h3>
 
 <p>
   <picture><source media="(max-width: 502px)" srcset="./profile/es/tech-1-phone.svg"><source media="(min-width: 1200px) and (max-width: 1299px)" srcset="./profile/es/tech-1.svg" width="49%"><img src="./profile/es/tech-1.svg" width="420" alt="Backend: Java, Spring Boot, Microservicios, APIs REST, Spring Security, Hibernate / JPA, Maven, Node.js, Python"></picture>
@@ -47,9 +47,9 @@ Me motiva participar en proyectos de alto impacto. Además, sigo formándome de 
 
 <br>
 
-<h3><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/es/title-projects-dark.svg"><img src="./profile/es/title-projects-light.svg" alt="🚀 Proyectos"></picture></h3>
+<h3><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/es/label-projects-dark.svg"><img src="./profile/es/label-projects-light.svg" align="top" alt="Proyectos"></picture><br><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/es/title-projects-1-dark.svg"><img src="./profile/es/title-projects-1-light.svg" align="top" alt="Lo"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="./profile/es/title-projects-2-dark.svg"><img src="./profile/es/title-projects-2-light.svg" align="top" alt="que"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="./profile/es/title-projects-3-dark.svg"><img src="./profile/es/title-projects-3-light.svg" align="top" alt="he"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="./profile/es/title-projects-4-dark.svg"><img src="./profile/es/title-projects-4-light.svg" align="top" alt="creado"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="./profile/es/title-projects-5-dark.svg"><img src="./profile/es/title-projects-5-light.svg" align="top" alt="por"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="./profile/es/title-projects-6-dark.svg"><img src="./profile/es/title-projects-6-light.svg" align="top" alt="mi"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="./profile/es/title-projects-7-dark.svg"><img src="./profile/es/title-projects-7-light.svg" align="top" alt="cuenta"></picture></h3>
 
-Aplicaciones propias que he desarrollado.
+Webs, apps, plataformas y automatizaciones que he desarrollado.
 
 <table>
 <tr><td><picture><img src="./profile/wide.svg" width="1000" height="12" align="right" alt=""></picture><picture><source media="(max-width: 639.98px), (min-width: 768px) and (max-width: 1011.98px)" srcset="./profile/wide.svg" width="1" height="1"><img src="./profile/es/google-play-soon.svg" height="34" align="right" alt="Google Play (Próximamente)"></picture><a href="https://apps.apple.com/es/app/barbelite/id6848084930"><picture><source media="(max-width: 639.98px), (min-width: 768px) and (max-width: 1011.98px)" srcset="./profile/wide.svg" width="1" height="1"><img src="./profile/app-store.svg" height="34" align="right" alt="App Store"></picture></a><a href="https://barbelite.com"><picture><source media="(max-width: 639.98px), (min-width: 768px) and (max-width: 1011.98px)" srcset="./profile/wide.svg" width="1" height="1"><img src="./profile/es/view.svg" height="34" align="right" alt="Ver"></picture></a><picture><source media="(max-width: 639.98px), (min-width: 768px) and (max-width: 1011.98px)" srcset="./profile/wide.svg" width="1000" height="1"><img src="./profile/wide.svg" width="1" height="1" align="right" alt=""></picture><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/es/kind-platforms-dark.svg"><img src="./profile/es/kind-platforms-light.svg" align="top" alt="Plataforma o app"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="./profile/devices-mobile-tablet-desktop-dark.svg"><img src="./profile/devices-mobile-tablet-desktop-light.svg" align="top" alt="Móvil, Tablet, Ordenador"></picture><picture><img src="./profile/wide.svg" width="1" height="32" align="top" alt=""></picture><br><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/names/barbelite-dark.svg"><img src="./profile/names/barbelite-light.svg" align="top" alt="Barbelite"></picture><picture><img src="./profile/wide.svg" width="1" height="40" align="top" alt=""></picture><br>Las citas de tu barbería, reservadas en segundos.<picture><source media="(max-width: 639.98px), (min-width: 768px) and (max-width: 1011.98px)" srcset="./profile/wide.svg" width="1000" height="1"><img src="./profile/wide.svg" width="1" height="1" alt=""></picture><a href="https://barbelite.com"><picture><source media="(min-width: 640px) and (max-width: 767.98px), (min-width: 1012px)" srcset="./profile/wide.svg" width="1" height="1"><img src="./profile/es/view.svg" height="34" alt="Ver"></picture></a>&nbsp; <a href="https://apps.apple.com/es/app/barbelite/id6848084930"><picture><source media="(min-width: 640px) and (max-width: 767.98px), (min-width: 1012px)" srcset="./profile/wide.svg" width="1" height="1"><img src="./profile/app-store.svg" height="34" alt="App Store"></picture></a>&nbsp; <picture><source media="(min-width: 640px) and (max-width: 767.98px), (min-width: 1012px)" srcset="./profile/wide.svg" width="1" height="1"><img src="./profile/es/google-play-soon.svg" height="34" alt="Google Play (Próximamente)"></picture><picture><source media="(max-width: 639.98px), (min-width: 768px) and (max-width: 1011.98px)" srcset="./profile/wide.svg" width="1" height="46"><img src="./profile/wide.svg" width="1" height="33" align="top" alt=""></picture></td></tr>
@@ -69,7 +69,7 @@ Aplicaciones propias que he desarrollado.
 
 <br>
 
-<h3><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/title-stats-dark.svg"><img src="./profile/title-stats-light.svg" alt="📊 GitHub Stats"></picture></h3>
+<h3><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/title-stats-1-dark.svg"><img src="./profile/title-stats-1-light.svg" align="top" alt="GitHub"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="./profile/title-stats-2-dark.svg"><img src="./profile/title-stats-2-light.svg" align="top" alt="Stats"></picture></h3>
 
 <p>
   <picture><source media="(min-width: 1200px) and (max-width: 1299px)" srcset="./profile/stats.svg" height="156"><img src="./profile/stats.svg" alt="GitHub Stats" height="163"></picture>
@@ -78,6 +78,8 @@ Aplicaciones propias que he desarrollado.
 
 <br>
 
-<h3><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/es/title-talk-dark.svg"><img src="./profile/es/title-talk-light.svg" alt="¿Hablamos?"></picture></h3>
+<h3><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/es/label-talk-dark.svg"><img src="./profile/es/label-talk-light.svg" align="top" alt="Contacto"></picture><br><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/es/title-talk-1-dark.svg"><img src="./profile/es/title-talk-1-light.svg" align="top" alt="¿Hablamos?"></picture></h3>
 
-Escríbeme a <a href="mailto:diegoma2933@gmail.com">diegoma2933@gmail.com</a> o visita <a href="https://diegomartinarellano.com">diegomartinarellano.com</a>
+Escríbeme por <a href="mailto:diegoma2933@gmail.com">email</a>, <a href="https://www.linkedin.com/in/diego-martin-arellano/">LinkedIn</a> o el <a href="https://diegomartinarellano.com#contacto">formulario</a>.
+
+<a href="mailto:diegoma2933@gmail.com">diegoma2933@gmail.com</a> · <a href="https://diegomartinarellano.com">diegomartinarellano.com</a>
