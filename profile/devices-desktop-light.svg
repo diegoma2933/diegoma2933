@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="18" height="20" viewBox="0 0 18 20"><style>svg{--ink:#1c1c1f;--on:#fff;--text-2:#5b5b62;--card:#f2f2f4;--paper:#fff;--border:#85858d;--chip:#dcdce1;--rule:#c6c6cc}.ink{fill:var(--ink)}.on{fill:var(--on)}.t2{fill:var(--text-2)}.card{fill:var(--card)}.paper{fill:var(--paper)}
+.ink .line{stroke:var(--ink)}.on .line{stroke:var(--on)}.t2 .line{stroke:var(--text-2)}.edge{fill:var(--paper);stroke:var(--border)}
+.chip{fill:var(--chip)}.rule{fill:none;stroke:var(--rule)}
+.draw .line *{stroke-dasharray:1 1.1;animation:draw 9s ease-in-out infinite}@keyframes draw{0%,100%{stroke-dashoffset:1.05}16%,92%{stroke-dashoffset:0}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}.draw .line *{stroke-dasharray:none}}</style><g class="t2" transform="translate(0 1) scale(0.75)"><g class="line" fill="none" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="4" width="19" height="12.5" rx="2"/><path d="M12 16.5v4M8 20.5h8"/></g></g></svg>
